@@ -311,6 +311,70 @@ th {
   color: #374151;
 }
 
+.job-list {
+  display: grid;
+  gap: 16px;
+}
+
+.job-card h2 {
+  font-size: 18px;
+  margin-bottom: 2px;
+}
+
+.job-card h3 {
+  font-size: 15px;
+  margin: 16px 0 8px;
+}
+
+.job-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.job-card-header .subtitle {
+  margin-bottom: 0;
+}
+
+.job-meta,
+.job-comments {
+  color: #4b5563;
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+.assigned-models {
+  list-style: none;
+  display: grid;
+  gap: 8px;
+}
+
+.assigned-models li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.job-assign-controls {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.job-assign-controls .form-group {
+  margin-bottom: 0;
+}
+
+.job-expenses,
+.expense-form {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid #e5e7eb;
+}
+
 @media (max-width: 768px) {
   .navbar {
     flex-wrap: wrap;
@@ -327,5 +391,11 @@ th {
   .form-row {
     flex-direction: column;
     gap: 0;
+  }
+
+  .job-card-header,
+  .job-assign-controls {
+    align-items: stretch;
+    flex-direction: column;
   }
 }

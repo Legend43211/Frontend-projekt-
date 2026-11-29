@@ -68,7 +68,7 @@ export default function App() {
             <Route
               path="/my-jobs"
               element={
-                <ProtectedRoute>
+                <ProtectedRoute requireModel>
                   <ModelJobsPage />
                 </ProtectedRoute>
               }

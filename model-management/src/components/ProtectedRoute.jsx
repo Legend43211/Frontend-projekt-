@@ -1,7 +1,11 @@
 import { Navigate } from "react-router-dom";
 import { useAuth } from "../contexts/AuthContext";
 
-export default function ProtectedRoute({ children, requireManager = false }) {
+export default function ProtectedRoute({
+  children,
+  requireManager = false,
+  requireModel = false,
+}) {
   const { isLoggedIn, user } = useAuth();
 
   if (!isLoggedIn) {
@@ -9,6 +13,10 @@ export default function ProtectedRoute({ children, requireManager = false }) {
   }
 
   if (requireManager && !user?.isManager) {
+    return <Navigate to="/" replace />;
+  }
+
+  if (requireModel && user?.isManager) {
     return <Navigate to="/" replace />;
   }
 
